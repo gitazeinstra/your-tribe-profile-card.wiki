@@ -1,4 +1,4 @@
-Op deze wiki staan mijn schetsen van mijn visitekaartje
+Op deze wiki staan mijn schetsen van mijn visitekaartje. 
 
 # Schetsen 
 ### Eerste schets
@@ -12,7 +12,7 @@ Ik vond deze opdracht super moeilijk. Ik had niet die inspiratie om zoveel schet
 ![schets2](https://github.com/gitazeinstra/your-tribe-profile-card/assets/40466580/771302db-191e-488b-9004-56c1cf0c062c)
 
 ### Visuele Hiërarchie
-Pas vanaf hier ben ik gaan nadenken over de visuele hiërarchie. Ik heb gekozen voor mijn naam in het groot in het wit op een blauwe achtergrond omdat dat opvalt. Daaronder gelijk een foto. Daaronder heb in het klein persoonlijke informatie over mij met een icoontjes uit Sims 4. De achtergrond van dat stuk is wit met een blauwe kleur. Daaronder zit een automatische slider met overige info over mij. Ik heb daar gekozen om dat op dezelfde blauwe achtergrond als mijn naam te doen met een donkerdere blauwe kleur voor de letters dan de persoonlijke info. Donker genoeg zodat het nog wel leesbaar is, maar niet zo opvallend dat je ogen daar eerst naar toe gaan. 
+Pas vanaf hier ben ik gaan nadenken over de visuele hiërarchie. Ik heb gekozen voor mijn naam in het groot in het wit op een blauwe achtergrond omdat dat opvalt. Daaronder gelijk een foto. Daaronder heb in het klein persoonlijke informatie over mij met een icoontjes uit Sims 4. De achtergrond van dat stuk is wit met een blauwe kleur. Daaronder zit een automatische slider met overige info over mij. Ik heb daar gekozen om dat op dezelfde blauwe achtergrond als mijn naam te doen met een donkerdere blauwe kleur voor de letters dan de persoonlijke info. Donker genoeg zodat het nog wel leesbaar is, maar niet zo opvallend dat je ogen daar eerst naar toe gaan. Voor de lettertype heb ik de Sims 4 font geïmporteerd
 
 ![hierarchie1](https://github.com/gitazeinstra/your-tribe-profile-card/assets/40466580/615de7de-4ce6-49d0-890f-3c97a863ba1e)
 
