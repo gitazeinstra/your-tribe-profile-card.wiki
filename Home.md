@@ -1,1 +1,0 @@
-Op deze wiki staan mijn schetsen van mijn visitekaartje
